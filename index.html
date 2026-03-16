@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Followback Checker – Wer folgt dir nicht zurück?</title>
+    <meta name="description" content="Finde heraus, wer dir auf Instagram nicht zurückfolgt. Lade deine Instagram-Daten hoch und erhalte sofort eine Liste aller Nicht-Zurückfolger.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" stroke="url(#ig)" stroke-width="2"/>
+                <circle cx="12" cy="12" r="5" stroke="url(#ig)" stroke-width="2"/>
+                <circle cx="17.5" cy="6.5" r="1.5" fill="url(#ig)"/>
+                <defs><linearGradient id="ig" x1="2" y1="22" x2="22" y2="2"><stop stop-color="#F77737"/><stop offset=".5" stop-color="#FD1D1D"/><stop offset="1" stop-color="#833AB4"/></linearGradient></defs>
+            </svg>
+            <span class="logo-text">FollowCheck</span>
+        </div>
+    </header>
+
+    <main class="app-container">
+
+        <!-- HERO -->
+        <section id="section-hero" class="section active">
+            <div class="hero-content">
+                <div class="hero-badge">Instagram Tool</div>
+                <h1 class="hero-title">Wer folgt dir <span class="gradient-text">nicht zurück?</span></h1>
+                <p class="hero-subtitle">Lade deine Instagram-Daten als ZIP-Datei hoch und finde in Sekunden heraus, wer dir nicht zurückfolgt. Alles bleibt auf deinem Gerät – 100% sicher.</p>
+                <button id="btn-start" class="btn btn-primary btn-lg">
+                    <span>Jetzt prüfen</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-icon">🔒</span><span>100% Lokal</span></div>
+                    <div class="stat"><span class="stat-icon">⚡</span><span>Sofort-Ergebnis</span></div>
+                    <div class="stat"><span class="stat-icon">🆓</span><span>Kostenlos</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- UPLOAD -->
+        <section id="section-upload" class="section">
+            <button class="btn-back" id="btn-back-upload">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                Zurück
+            </button>
+            <h2 class="section-title">Instagram-Daten hochladen</h2>
+            <p class="section-subtitle">Lade deine Instagram-Daten als <code>.zip</code> Datei hoch – die Webseite findet Follower und Following automatisch.</p>
+
+            <!-- Tutorial -->
+            <div class="tutorial-toggle" id="tutorial-toggle">
+                <div class="tutorial-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Wie lade ich meine Instagram-Daten herunter?</span>
+                    <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+                <div class="tutorial-content" id="tutorial-content">
+                    <div class="tutorial-steps">
+                        <div class="step"><div class="step-number">1</div><div class="step-content"><strong>Instagram App öffnen</strong><p>Gehe auf dein Profil → Menü (☰) oben rechts</p></div></div>
+                        <div class="step"><div class="step-number">2</div><div class="step-content"><strong>Kontocenter</strong><p>Tippe auf <em>Kontocenter</em> → <em>Deine Informationen und Berechtigungen</em></p></div></div>
+                        <div class="step"><div class="step-number">3</div><div class="step-content"><strong>Herunterladen</strong><p><em>Deine Informationen herunterladen</em> → <em>Herunterladen oder übertragen</em></p></div></div>
+                        <div class="step"><div class="step-number">4</div><div class="step-content"><strong>Account wählen</strong><p>Wähle deinen Instagram-Account → <em>Weiter</em></p></div></div>
+                        <div class="step"><div class="step-number">5</div><div class="step-content"><strong>Daten auswählen</strong><p><em>Einige deiner Informationen</em> → <strong>Follower</strong> und <strong>Abonniert</strong> aktivieren → <em>Weiter</em></p></div></div>
+                        <div class="step"><div class="step-number">6</div><div class="step-content"><strong>Format: JSON</strong><p><em>Auf Gerät herunterladen</em>, Format: <strong>JSON</strong>, Zeitraum: <strong>Gesamte Zeit</strong> → <em>Anfrage erstellen</em></p></div></div>
+                        <div class="step"><div class="step-number">7</div><div class="step-content"><strong>ZIP herunterladen</strong><p>Du bekommst eine Benachrichtigung. Lade die ZIP-Datei herunter und lade sie hier hoch!</p></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upload Zone -->
+            <div class="upload-box" id="upload-zone">
+                <input type="file" id="file-input" accept=".zip" hidden>
+                <div class="upload-content" id="upload-content">
+                    <div class="upload-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>ZIP-Datei hochladen</h3>
+                    <p>Instagram-Daten (.zip) hierher ziehen<br>oder klicken zum Auswählen</p>
+                </div>
+                <div class="upload-success" id="upload-success" style="display:none">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <span class="upload-filename" id="upload-filename"></span>
+                    <span class="upload-count" id="upload-count"></span>
+                </div>
+                <!-- Loading state -->
+                <div class="upload-loading" id="upload-loading" style="display:none">
+                    <div class="spinner"></div>
+                    <span>ZIP wird analysiert...</span>
+                </div>
+            </div>
+
+            <button id="btn-analyze" class="btn btn-primary btn-lg" disabled>
+                <span>Analyse starten</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </button>
+            <div id="upload-error" class="error-msg" style="display:none"></div>
+        </section>
+
+        <!-- RESULTS -->
+        <section id="section-results" class="section">
+            <button class="btn-back" id="btn-back-results">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                Zurück
+            </button>
+            <h2 class="section-title">Ergebnis</h2>
+            <div class="results-summary">
+                <div class="result-stat">
+                    <span class="result-stat-value" id="stat-followers">0</span>
+                    <span class="result-stat-label">Follower</span>
+                </div>
+                <div class="result-stat">
+                    <span class="result-stat-value" id="stat-following">0</span>
+                    <span class="result-stat-label">Folgst du</span>
+                </div>
+                <div class="result-stat highlight">
+                    <span class="result-stat-value" id="stat-not-following">0</span>
+                    <span class="result-stat-label">Folgen nicht zurück</span>
+                </div>
+            </div>
+            <div class="results-controls">
+                <div class="search-box">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" id="search-input" placeholder="Benutzername suchen...">
+                </div>
+                <button id="btn-copy-all" class="btn btn-secondary" title="Alle kopieren">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    <span>Kopieren</span>
+                </button>
+            </div>
+            <div id="results-list" class="results-list"></div>
+            <div class="results-footer">
+                <button id="btn-new-check" class="btn btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                    <span>Neue Überprüfung</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="toast" class="toast" style="display:none">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span id="toast-text"></span>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
